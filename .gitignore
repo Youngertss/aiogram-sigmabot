@@ -1,0 +1,11 @@
+examples/
+
+settings.py
+test.py
+quest.txt
+
+__pycache__/
+*.pyc
+
+venv/
+env/

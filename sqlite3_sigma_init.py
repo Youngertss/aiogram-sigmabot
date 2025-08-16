@@ -33,7 +33,6 @@ for i in range(0, len(lines), 4):
     # Записываем данные в базу данных
     cursor.execute("INSERT INTO questions (id, question, answer1, answer2, answer3, prize1, prize2, prize3) VALUES (?, ?, ?, ?, ?, ?, ?, ?)", 
                    (question_id, question, answers[0][:-3], answers[1][:-3], answers[2][:-3], prizes[0], prizes[1], prizes[2]))
-
     # Увеличиваем индекс вопроса
     question_id += 1
 

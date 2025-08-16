@@ -1,8 +1,7 @@
 INFO_TEXT = """
-Я сигма бот и я могу оценить твою сигменность, подарить эмоцию сёгмы,
-уделить время (в отличие от обычных людей) и поделиться енергией сегмы 😯🙂
+I'm a sigma bot, and I can assess your sigma potential, give you the emotion of sigma, spend time with you (unlike regular people), and share the energy of sigma 😯🙂
 
-/help - посмотреть все комманды
+/help - see all commands
 """
 
 sigma_stickers = ["CAACAgIAAxkBAAELELxljusGNPUJbWX_hTvTrnaZLzv0WwACgDcAAnrq2EqxeV8-FQeT4DQE",
